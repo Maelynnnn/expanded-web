@@ -1,0 +1,9 @@
+
+html, body { height: 100%; }
+body {
+    margin: 0;                   /* 去掉默认外边距 */
+    background: #f9f9f9;         /* ← 改这里的颜色 */
+    display: flex;               /* 启用 Flex 布局 */
+    align-items: center;         /* 垂直居中 */
+    justify-content: center;     /* 水平居中 */
+}

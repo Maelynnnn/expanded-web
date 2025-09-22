@@ -1,0 +1,10 @@
+
+html, body { height: 100%; }
+body {
+    margin: 0;                   /* 去掉默认外边距 */
+    background: #cfcfcf;         /* ← 改这里的颜色 */
+    display: flex;               /* 启用 Flex 布局 */
+    align-items: center;         /* 垂直居中 */
+    justify-content: center;     /* 水平居中 */
+}
+h1 { font: 700 48px/1.2 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
